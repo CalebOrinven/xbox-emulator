@@ -65,3 +65,10 @@ Counted live by `tools/progress/gen.py`; full table with evidence in [docs/MILES
 ## Credit
 
 Upstream: [drycheetah84/TomBox](https://github.com/drycheetah84/TomBox) (base commit `7e8064f`). The map and badges here are generated in this repo by `tools/progress/gen.py`, which keeps upstream's metric definitions and style for the first four sections.
+
+
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=CalebOrinven/xbox-emulator&type=Date)](https://star-history.com/#CalebOrinven/xbox-emulator&Date)
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
